@@ -1,0 +1,110 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Pooja Thombare</title>
+<meta name="claude:search" content="Portfolio website of Pooja Thombare, a MERN stack developer. Shows projects with screenshots and live links, experience, skills and education.">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,600;12..96,800&family=IBM+Plex+Sans:wght@400;500;600&display=swap">
+<style>
+/* layout: intro, then large project rows, then experience, skills, education */
+:root{--bg:#f3f6f5;--card:#fff;--fg:#13272b;--muted:#53696d;--line:#d5e0de;--accent:#0b6e69;--on:#fff;--sun:#f4b63f;
+--head:'Bricolage Grotesque',system-ui,sans-serif;--body:'IBM Plex Sans',system-ui,sans-serif}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#0e1a1d;--card:#152529;--fg:#e7f0ee;--muted:#9db3b4;--line:#284046;--accent:#5fd0c6;--on:#08201e;color-scheme:dark}}
+:root[data-theme="dark"]{--bg:#0e1a1d;--card:#152529;--fg:#e7f0ee;--muted:#9db3b4;--line:#284046;--accent:#5fd0c6;--on:#08201e;color-scheme:dark}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{background:var(--bg);color:var(--fg);font:16px/1.65 var(--body)}
+.wrap{max-width:1000px;margin:auto;padding-left:max(20px,env(safe-area-inset-left,0px));padding-right:max(20px,env(safe-area-inset-right,0px))}
+nav{display:flex;justify-content:space-between;flex-wrap:wrap;gap:12px;padding-block:20px}
+nav b{font:800 1.15rem var(--head)}
+nav div{display:flex;gap:20px;flex-wrap:wrap}
+a{color:var(--accent)}
+nav a{color:var(--fg);text-decoration:none}
+a:focus-visible,button:focus-visible{outline:3px solid var(--sun);outline-offset:3px}
+h1,h2,h3{font-family:var(--head);line-height:1.1;margin:0;text-wrap:balance}
+.hero{display:grid;grid-template-columns:1fr;gap:40px;align-items:center;padding-block:56px 72px}
+h1{font-size:clamp(2.5rem,7vw,4.5rem);font-weight:800}
+h1 span{background:linear-gradient(transparent 68%,var(--sun) 68% 90%,transparent 90%)}
+.lead{font-size:1.15rem;color:var(--muted);max-width:52ch}
+.btn{display:inline-block;padding:11px 20px;border-radius:8px;border:2px solid var(--accent);text-decoration:none;font-weight:600}
+.fill{background:var(--accent);color:var(--on)}
+.row{display:flex;gap:12px;flex-wrap:wrap}
+section{padding-block:40px;border-top:1px solid var(--line)}
+h2{font-size:2rem;margin-bottom:28px}
+.project{display:grid;grid-template-columns:1.25fr 1fr;gap:32px;align-items:center;margin-bottom:48px}
+.project:nth-of-type(even) .shot{order:2}
+.shot{display:block;border:1px solid var(--line);border-radius:12px;overflow:hidden;background:var(--card);line-height:0}
+.shot img{width:100%}
+h3{font-size:1.4rem}
+ul.tags{display:flex;flex-wrap:wrap;gap:8px;padding:0;list-style:none}
+ul.tags li{border:1px solid var(--line);background:var(--card);border-radius:6px;padding:3px 10px;font-size:.88rem}
+.cols{display:grid;grid-template-columns:repeat(3,1fr);gap:24px}
+.cols p{color:var(--muted);margin:8px 0 0}
+dl{display:grid;grid-template-columns:150px 1fr;gap:14px;margin:0}
+dt{color:var(--muted)}dd{margin:0}
+footer{padding-block:32px;color:var(--muted);border-top:1px solid var(--line)}
+@media (max-width:720px){.hero,.project,.cols{grid-template-columns:1fr}.project:nth-of-type(even) .shot{order:0}dl{grid-template-columns:1fr;gap:2px}dd{margin-bottom:12px}}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+</style>
+<style>body{margin:0}img{max-width:100%}</style>
+</head>
+<body>
+<div class="wrap">
+<nav><b>Pooja Thombare</b><div><a href="#work">Projects</a><a href="#experience">Experience</a><a href="#skills">Skills</a><a href="#education">Education</a></div></nav>
+<header class="hero">
+<div>
+<h1>Hi, I'm Pooja.<br><span>MERN developer.</span></h1>
+<p class="lead">I am an Electronics and Telecommunication engineering student from Sangli, Maharashtra, graduating in 2027. I build web applications and I am interested in AI and agentic AI. I am looking for a developer role.</p>
+<div class="row"><a class="btn fill" href="#work">See my projects</a><span class="row" id="contact"></span></div>
+</div>
+</header>
+
+<section id="work"><h2>Projects</h2>
+<article class="project">
+<a class="shot" href="https://sprintflow-olive.vercel.app/" target="_blank" rel="noopener"><img src="sprintflow.jpg" alt="SprintFlow backlog screen with two planned sprints"></a>
+<div><h3>SprintFlow</h3><p>A project tracker for planning and following team work in sprints.</p>
+<ul class="tags"><li>Kanban board</li><li>Sprint planning</li><li>Drag and drop</li><li>Dashboard</li><li>Search and filters</li></ul>
+<a class="btn" href="https://sprintflow-olive.vercel.app/" target="_blank" rel="noopener">Open SprintFlow</a></div>
+</article>
+<article class="project">
+<a class="shot" href="https://mess-mate-lovat-two.vercel.app/" target="_blank" rel="noopener"><img src="messmate.jpg" alt="MessMate home page with facilities cards"></a>
+<div><h3>MessMate</h3><p>A mess management app that keeps daily meals, attendance and bills in one place.</p>
+<ul class="tags"><li>Daily attendance</li><li>Weekly menu</li><li>Automatic bills</li><li>Complaint box</li></ul>
+<a class="btn" href="https://mess-mate-lovat-two.vercel.app/" target="_blank" rel="noopener">Open MessMate</a></div>
+</article>
+<div class="cols">
+<div><h3>SyncSpace</h3><p>Real-time collaborative platform.</p></div>
+<div><h3>SupportPilot</h3><p>AI customer support platform.</p></div>
+<div><h3>Artisan store</h3><p>MERN e-commerce site for handmade products by local artisans.</p></div>
+</div>
+</section>
+
+<section id="experience"><h2>Experience</h2>
+<dl><dt>Jul – Oct 2026</dt><dd><b>MERN Stack Developer Intern</b>, Axlero</dd></dl></section>
+
+<section id="skills"><h2>Skills</h2>
+<dl>
+<dt>Languages</dt><dd>C, C++, JavaScript, TypeScript, Python</dd>
+<dt>Frontend</dt><dd>HTML, CSS, React, Tailwind, Bootstrap</dd>
+<dt>Backend</dt><dd>Express.js, MongoDB</dd>
+<dt>Tools</dt><dd>Git, GitHub</dd>
+</dl></section>
+
+<section id="education"><h2>Education and achievements</h2>
+<dl>
+<dt>2023 – 2027</dt><dd><b>B.Tech, Electronics and Telecommunication</b><br>Padmabhooshan Vasantraodada Patil Institute of Technology, Budhgaon, Sangli</dd>
+<dt>2021</dt><dd>HSC Science, 80%<br>Rajarambapu Patil Madhyamik Prashala &amp; Jr. College, Sankh</dd>
+<dt>Achievements</dt><dd>Ideathon finalist<br>Myntra Quiz Challenge winner (rank 88)</dd>
+<dt>I speak</dt><dd>Marathi, Hindi, English</dd>
+</dl></section>
+<footer>Pooja Thombare · Sangli, Maharashtra</footer>
+</div>
+<script>
+// Fill in your contact details
+const me={email:"",github:"",linkedin:""};
+const c=document.getElementById("contact");
+[["GitHub",me.github],["LinkedIn",me.linkedin],["Email",me.email&&"mailto:"+me.email]].forEach(([t,h])=>{if(!h)return;const a=document.createElement("a");a.className="btn";a.textContent=t;a.href=h;a.target="_blank";a.rel="noopener";c.append(a)});
+</script>
+</body>
+</html>
